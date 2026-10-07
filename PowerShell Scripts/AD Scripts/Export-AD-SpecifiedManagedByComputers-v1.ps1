@@ -1,5 +1,5 @@
 # -----------------------------------------------
-# Export-SpecifiedManagedByComputers-v1.ps1
+# Export-AD-SpecifiedManagedByComputers-v1.ps1
 # Created By: Kent Fulton
 # Last Edited: 10-07-2026
 # -----------------------------------------------
